@@ -10,7 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shaik-liyakhat-yusuf-raza786274/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaikliyakhatyusufraza@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-34A853?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1ayMcOysSCFAwgGmn92sdoy3piGDKZEaa/view?usp=sharing)
+[![Resume](https://img.shields.io/badge/VIEW_RESUME-34A853?style=for-the-badge&cacheSeconds=86400)](https://drive.google.com/file/d/1ayMcOysSCFAwgGmn92sdoy3piGDKZEaa/view?usp=sharing)
 
 </div>
 
@@ -39,7 +39,7 @@ I'm a **Full-Stack Software Engineer** and final-year **B.Tech AI & Data Science
 
 **Languages**
 
-![Java](https://img.shields.io/badge/Core_Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Core_Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white&cacheSeconds=86400)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
@@ -51,15 +51,15 @@ I'm a **Full-Stack Software Engineer** and final-year **B.Tech AI & Data Science
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Responsive UI](https://img.shields.io/badge/Responsive_UI_Design-7E57C2?style=flat-square)
+![Responsive UI](https://img.shields.io/badge/Responsive_UI_Design-7E57C2?style=flat-square&cacheSeconds=86400)
 
 **Backend & Databases**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![REST](https://img.shields.io/badge/RESTful_APIs-009688?style=flat-square)
+![REST](https://img.shields.io/badge/RESTful_APIs-009688?style=flat-square&cacheSeconds=86400)
 ![JWT](https://img.shields.io/badge/JWT_Auth-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![RBAC](https://img.shields.io/badge/RBAC-546E7A?style=flat-square)
+![RBAC](https://img.shields.io/badge/RBAC-546E7A?style=flat-square&cacheSeconds=86400)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 **Tools & Platforms**
@@ -69,7 +69,7 @@ I'm a **Full-Stack Software Engineer** and final-year **B.Tech AI & Data Science
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
 ![Chrome APIs](https://img.shields.io/badge/Chrome_Extension_APIs-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
-![AI](https://img.shields.io/badge/AI_Service_Integration-8E44AD?style=flat-square)
+![AI](https://img.shields.io/badge/AI_Service_Integration-8E44AD?style=flat-square&cacheSeconds=86400)
 
 ---
 
@@ -107,10 +107,10 @@ I'm a **Full-Stack Software Engineer** and final-year **B.Tech AI & Data Science
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=LIYAKHAT-YUSUF-RAZA&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LIYAKHAT-YUSUF-RAZA&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img height="170" src="./profile/stats.svg" alt="GitHub stats" />
+<img height="170" src="./profile/top-langs.svg" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=LIYAKHAT-YUSUF-RAZA&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="./profile/streak.svg" alt="GitHub streak" />
 
 </div>
 
