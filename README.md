@@ -8,6 +8,7 @@
 
 📍 Gudivada, Andhra Pradesh, India
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-7E57C2?style=for-the-badge)](https://liyakhat-portfolio.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shaik-liyakhat-yusuf-raza786274/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaikliyakhatyusufraza@gmail.com)
 [![Resume](https://img.shields.io/badge/VIEW_RESUME-34A853?style=for-the-badge&cacheSeconds=86400)](https://drive.google.com/file/d/1ayMcOysSCFAwgGmn92sdoy3piGDKZEaa/view?usp=sharing)
@@ -120,6 +121,7 @@ I'm open to collaborating on **open source, AI-powered web apps, hackathons and 
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-7E57C2?style=for-the-badge)](https://liyakhat-portfolio.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shaik-liyakhat-yusuf-raza786274/)
 [![Email](https://img.shields.io/badge/Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaikliyakhatyusufraza@gmail.com)
 
